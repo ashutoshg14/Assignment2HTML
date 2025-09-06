@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-2</title>
+</head>
+<body>
+    <form action="/server">
+        <h1>FORMS</h1>
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" placeholder="Enter name" id="name" name="name">
+            <br><br>
+        </div>
+        <div>
+            <label for="email">Email-id:</label>
+            <input type="email" placeholder="Enter email" id="email" name="email">
+            <br><br>
+        </div>
+        <div>
+            <label for="pass">Password:</label>
+            <input type="password" placeholder="Enter password" id="pass" name="pass" required>
+            <br><br>
+        </div>
+        <div>
+             <label for="phone">Phone:</label>
+             <input type="phone" placeholder="Phone No" id="phone" name="pho">
+             <br><br>
+        </div>
+        <div>
+             <label for="date">Date:</label>
+             <input type="datetime-local" id="date" name="dat">
+             <br><br>
+        </div>
+    
+        <div>
+            Language:
+            <br><br>
+                <input type="radio" id="html" name="type" value="ht">
+                <label for="html">HTML</label>
+                <br>
+                <input type="radio" id="css" name="type" value="cs">
+                <label for="css">CSS</label>
+                <br>
+                <input type="radio" id="java" name="type" value="java">
+                <label for="java">Javascript</label>
+        </div>
+        <br>
+        <div>
+               Course:
+               <br><br>
+               <input type="checkbox" id="stck" value="java">
+               <label for="stck">java Stack</label>
+               <br>
+               <input type="checkbox" id="data" value="data">
+               <label for="data">Data Science</label>
+               <br>
+               <input type="checkbox" id="mern" value="mern">
+               <label for="mern">Mern Stack</label>
+        </div>
+        <br>
+        <div>
+              field:
+              <br><br>
+              <select name="lang" id="lang">
+                 <option value="">Select your option</option>
+                 <option value="ht">HTML</option>
+                 <option value="cs">CSS</option>
+                 <option value="js">JS</option>
+                 <option value="ot">Other</option>
+              </select>
+        </div>
+        <br>
+        <div>
+             <label for="feedback">Describe yourself :</label>
+             <br>
+             <textarea name="feed" id="feedback" value="fee" placeholder="Describe yourself?" rows="4"></textarea>
+        </div>
+        <br>
+             <div>
+                <input type="submit" value="Submit form">
+             </div>
+             <br>
+             <div>
+                <a href="./table.html">Click here for table file</a>
+             </div>
+    </form>
+</body>
+</html>
